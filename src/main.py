@@ -38,7 +38,6 @@ def main():
     )
 
     # Mostramos por pantalla los resultados obtenidos.
-    print("\nPROBLEMA DE COBERTURA DE CONJUNTOS")
     print("==================================")
 
     print("\nEstaciones seleccionadas:")
